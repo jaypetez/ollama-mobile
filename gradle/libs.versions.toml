@@ -44,7 +44,7 @@ ndk = "29.0.14206865"
 cmake = "3.31.0"
 
 # --- AndroidX / Compose ----------------------------------------------------
-composeBom = "2026.09.00"
+composeBom = "2026.12.00"
 coreKtx = "1.19.1"
 activityCompose = "1.13.0"
 lifecycle = "2.11.0"
@@ -62,7 +62,7 @@ datastore = "1.3.0"
 
 # --- Platform --------------------------------------------------------------
 work = "2.12.0"
-biometric = "1.1.0"
+biometric = "1.4.0"
 profileinstaller = "1.4.1"
 
 # --- Kotlin libraries ------------------------------------------------------
