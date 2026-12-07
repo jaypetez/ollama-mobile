@@ -14,8 +14,8 @@
 # AGP 9 is not optional: Hilt 2.60+ refuses to apply on AGP 8, and Gradle 9.6
 # removed internal APIs that AGP 8.x still uses. The 8.x line is a dead end.
 agp = "9.5.2"
-kotlin = "2.4.21"
-ksp = "2.3.14"
+kotlin = "2.5.0"
+ksp = "2.3.15"
 # Not a dependency this project declares. Netty arrives transitively on the
 # tooling classpaths AGP adds to every Android module -- the three pure-JVM
 # modules (:core-model, :core-llm-api, :core-llm-testing) resolve no netty at
