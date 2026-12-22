@@ -14,5 +14,16 @@ class AndroidHiltConventionPlugin : Plugin<Project> {
             add("kspTest", libs.findLibrary("hilt-compiler").get())
             add("testImplementation", libs.findLibrary("hilt-android-testing").get())
         }
+
+        // Hilt reads @Metadata through kotlin-metadata-jvm, which rejects classes from a
+        // Kotlin release newer than itself, and Hilt's transitive copy trails the compiler.
+        // Hold it at the Kotlin version so a Kotlin bump does not wait for a Hilt release.
+        // Processor classpaths only: nothing in the app uses this library.
+        val kotlinMetadata = libs.findLibrary("kotlin-metadata-jvm").get()
+        configurations.configureEach {
+            if (name.startsWith("hiltAnnotationProcessor") || name.startsWith("ksp")) {
+                resolutionStrategy.force(kotlinMetadata)
+            }
+        }
     }
 }
