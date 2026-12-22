@@ -49,14 +49,14 @@ anything to initialise, because the native stage has not landed.
 Build without that flag. Native inference is a later stage; the switch exists so
 nothing else has to change when it arrives.
 
-### `Could not find platforms;android-37.0`
+### `Could not find platforms;android-37.1`
 
-`compileSdk` is 37 and the platform is installed as `platforms;android-37.0` —
-note the `.0`, which is the minor version. Installing `platforms;android-37` is
+`compileSdk` is 37 and the platform is installed as `platforms;android-37.1` —
+note the `.1`, which is the minor version. Installing `platforms;android-37` is
 not the same package.
 
 ```bash
-sdkmanager "platforms;android-37.0" "build-tools;36.0.0"
+sdkmanager "platforms;android-37.1" "build-tools;36.0.0"
 ```
 
 ### Kotlin plugin errors, or duplicate-plugin complaints on a new module

@@ -30,9 +30,10 @@ jvmTarget = "17"
 # --- Android SDK levels ----------------------------------------------------
 # compileSdk 37 is forced by our dependencies: androidx.core 1.19, lifecycle
 # 2.11 and hilt-navigation-compose 1.4 all publish AAR metadata requiring it.
-# The platform is installed as `platforms;android-37.0`, hence compileSdkMinor.
+# Minor 1 is forced by Compose 1.13, whose AAR metadata requires 37.1.
+# The platform is installed as `platforms;android-37.1`, hence compileSdkMinor.
 compileSdk = "37"
-compileSdkMinor = "0"
+compileSdkMinor = "1"
 # targetSdk stays at 36 deliberately: targeting 37 makes the runtime
 # local-network permission mandatory, which would gate LAN discovery behind a
 # prompt before the onboarding flow that explains it exists.

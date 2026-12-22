@@ -209,7 +209,7 @@ build can sit alongside an installed release.
 
 * JDK 21. The Gradle toolchain requires it; bytecode target is 17.
 * Android SDK with:
-  * `platforms;android-37.0` — note the `.0`. compileSdk is 37 and it is installed as a
+  * `platforms;android-37.1` — note the `.1`. compileSdk is 37 and it is installed as a
     minor-versioned platform.
   * `build-tools;36.0.0`
   * `cmdline-tools` rev 22.0

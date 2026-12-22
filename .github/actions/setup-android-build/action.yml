@@ -1,7 +1,7 @@
 name: Set up Android build environment
 description: >-
   JDK 21, Gradle with branch-aware caching, and a fully provisioned Android SDK
-  (platform 37.0 + build-tools 36.0.0, licences accepted). Everything a Gradle
+  (platform 37.1 + build-tools 36.0.0, licences accepted). Everything a Gradle
   job needs and nothing it does not.
 
 # This composite is the SINGLE provisioning path for every workflow in this
@@ -52,12 +52,12 @@ inputs:
     description: >-
       Space-separated sdkmanager package strings. The default is the minimum
       this project builds against: compileSdk 37 ships as
-      "platforms;android-37.0" (note the .0) and is not preinstalled on hosted
+      "platforms;android-37.1" (note the .1) and is not preinstalled on hosted
       runners. Jobs that compile native code append
       "ndk;<version> cmake;<version>" — the versions must match
       gradle/libs.versions.toml or AGP downloads its own copy anyway.
     required: false
-    default: "platform-tools platforms;android-37.0 build-tools;36.0.0"
+    default: "platform-tools platforms;android-37.1 build-tools;36.0.0"
 
 runs:
   using: composite
