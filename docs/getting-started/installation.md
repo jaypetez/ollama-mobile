@@ -46,7 +46,7 @@ or check for a newer version periodically.
 | Tool | Version | Notes |
 | --- | --- | --- |
 | JDK | 21 | The Gradle toolchain is 21; bytecode target is 17. |
-| Android SDK Platform | `platforms;android-37.0` | Note the `.0` — `compileSdk` is 37 with minor 0. |
+| Android SDK Platform | `platforms;android-37.1` | Note the `.1` — `compileSdk` is 37 with minor 1. |
 | Android SDK Build-Tools | 36.0.0 | |
 | Android SDK cmdline-tools | 22.0 | |
 | Gradle | — | Do not install it. Use the wrapper (9.6.1). |
@@ -56,7 +56,7 @@ or check for a newer version periodically.
 Install the SDK packages with `sdkmanager`:
 
 ```bash
-sdkmanager "platforms;android-37.0" "build-tools;36.0.0"
+sdkmanager "platforms;android-37.1" "build-tools;36.0.0"
 ```
 
 Point the build at your SDK by setting `ANDROID_HOME`, or by creating

@@ -19,7 +19,7 @@ for a contribution guide:
 
 - **[Installation](getting-started/installation.md#build-from-source)** —
   toolchain versions and how to build. The short version: JDK 21, an Android SDK
-  with `platforms;android-37.0`, and `./gradlew assembleDebug`. No NDK.
+  with `platforms;android-37.1`, and `./gradlew assembleDebug`. No NDK.
 - **[Module map](architecture/module-map.md)** — the thirteen modules, the three
   layering rules `checkModuleGraph` enforces, and how to add a module.
 - **[CI](ci.md)** — what gates a merge and what does not.

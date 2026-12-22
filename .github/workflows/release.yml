@@ -88,7 +88,7 @@ jobs:
           # application module pins `ndkVersion` to the catalogue value so that
           # AGP can find llvm-strip and llvm-objcopy, and a mismatch here makes
           # AGP download its own copy mid-build.
-          sdk-packages: "platform-tools platforms;android-37.0 build-tools;36.0.0 ndk;29.0.14206865 cmake;3.31.0"
+          sdk-packages: "platform-tools platforms;android-37.1 build-tools;36.0.0 ndk;29.0.14206865 cmake;3.31.0"
 
       - name: Derive version from tag
         id: version

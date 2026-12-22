@@ -113,7 +113,7 @@ jobs:
         if: steps.guard.outputs.present == 'true'
         uses: ./.github/actions/setup-android-build
         with:
-          sdk-packages: "platform-tools platforms;android-37.0 build-tools;36.0.0 ndk;29.0.14206865 cmake;3.31.0"
+          sdk-packages: "platform-tools platforms;android-37.1 build-tools;36.0.0 ndk;29.0.14206865 cmake;3.31.0"
 
       - name: Export ANDROID_NDK_HOME
         if: steps.guard.outputs.present == 'true'

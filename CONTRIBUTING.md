@@ -15,7 +15,7 @@ You need:
 * **JDK 21.** Gradle runs on it and the toolchain requires it. Bytecode target stays at 17 because
   that is what AGP wants; you do not need a second JDK for that.
 * **Android SDK**, with exactly these packages:
-  * `platforms;android-37.0` — the `.0` matters. compileSdk is 37 and the platform is installed
+  * `platforms;android-37.1` — the `.1` matters. compileSdk is 37 and the platform is installed
     minor-versioned; `platforms;android-37` is a different (missing) package.
   * `build-tools;36.0.0`
   * `cmdline-tools` rev 22.0

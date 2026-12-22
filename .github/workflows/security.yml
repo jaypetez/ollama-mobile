@@ -73,7 +73,7 @@ jobs:
         # once it exists.
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      # Default sdk-packages: platform 37.0 and build-tools 36.0.0, and
+      # Default sdk-packages: platform 37.1 and build-tools 36.0.0, and
       # deliberately no NDK and no CMake — see the build step below.
       - name: Set up Android build environment
         uses: ./.github/actions/setup-android-build
@@ -179,7 +179,7 @@ jobs:
         uses: ./.github/actions/setup-android-build
         with:
           cache-disabled: "true"
-          sdk-packages: "platform-tools platforms;android-37.0 build-tools;36.0.0 ndk;29.0.14206865 cmake;3.31.0"
+          sdk-packages: "platform-tools platforms;android-37.1 build-tools;36.0.0 ndk;29.0.14206865 cmake;3.31.0"
 
       - name: Initialize CodeQL
         if: steps.submodule.outputs.present == 'true'

@@ -116,7 +116,7 @@ the configuration cache.
   `ollamamobile.quality` — and `ollamamobile.module.graph` beneath it — is applied *for* you by the
   application, library and jvm-library plugins; never apply either by hand.
 - **Room is `androidx.room` 2.8.x**, not "room3".
-- compileSdk 37 installs as `platforms;android-37.0` — the `.0` matters (`compileSdkMinor = 0`).
+- compileSdk 37 installs as `platforms;android-37.1` — the `.1` matters (`compileSdkMinor = 1`).
   targetSdk stays 36 deliberately: 37 makes the runtime local-network permission mandatory, which
   would gate LAN discovery behind a prompt before onboarding explains it.
 - JDK 21 toolchain, JVM 17 bytecode target.
