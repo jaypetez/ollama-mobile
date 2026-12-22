@@ -76,7 +76,7 @@ DENIED_PATHS=(
 
 # Checks that are SKIPPED by design on every Dependabot pull request. Treating a
 # by-design skip as a failure would refuse all of them:
-#   title                     semantic-pr exempts dependabot[bot] (semantic-pr.yml:38)
+#   title                     semantic-pr exempts dependabot[bot] (semantic-pr.yml:42)
 #   CodeQL (c-cpp, weekly)    schedule/dispatch only (security.yml:144)
 #   OSV scan (Gradle graph)   non-pull_request only (security.yml:296)
 EXPECTED_SKIPS=(

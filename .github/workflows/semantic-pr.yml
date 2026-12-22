@@ -8,8 +8,12 @@
 # change the other in the same pull request.
 name: semantic-pr
 
+# `pull_request`, not `pull_request_target`: GitHub blocks the latter on public
+# repositories by default, and a blocked run ends in startup_failure without
+# ever reporting `title` -- a required check, so nothing could merge. This job
+# only reads the title, so it never needed the privileged event.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, edited, reopened, synchronize, ready_for_review]
 
 permissions:
@@ -38,7 +42,6 @@ jobs:
     if: github.event.pull_request.user.login != 'dependabot[bot]'
     permissions:
       pull-requests: read
-      statuses: write
     steps:
       - uses: amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5 # v6.1.4
         env:
