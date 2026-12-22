@@ -157,7 +157,7 @@ until the following release.
   commit on the branch is Dependabot-authored and signed, because a collaborator
   can push to a bot branch while the pull request stays authored by the bot.
   Pushing breaks that check for good reason. Clicking "Update branch" also fires
-  `synchronize` as you rather than as the bot — `semantic-pr.yml:34-37` records
+  `synchronize` as you rather than as the bot — `semantic-pr.yml:38-41` records
   how that was first got wrong.
 - **A pull request you author is not exempt from what the bot is exempt from.**
   Dependabot skips both semantic-pr and DCO. A follow-up fix PR needs a
