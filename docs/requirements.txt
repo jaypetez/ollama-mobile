@@ -21,7 +21,7 @@ pymdown-extensions==13.1.2
 
 # Syntax highlighting engine behind pymdownx.highlight. Pinned explicitly
 # because a Pygments release adding or renaming a lexer changes rendered output.
-Pygments==2.21.0
+Pygments==2.21.1
 
 # Transitive, via mkdocs-material -> requests. Named here only to hold it above
 # CVE-2026-45409, where a crafted label makes idna.encode() bypass the fix for
